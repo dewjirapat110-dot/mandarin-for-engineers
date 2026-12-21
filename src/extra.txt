@@ -1,0 +1,62 @@
+你明天有時間嗎？/พรุ่งนี้คุณมีเวลาไหม/Do you have time tomorrow?
+我去年來過，昨天才回來。/เคยมาเมื่อปีก่อน เพิ่งกลับมาเมื่อวาน/I visited last year and just came back yesterday.
+有素菜嗎？/มีอาหารมังสวิรัติไหม/Do you have vegetarian dishes?
+紅茶無糖去冰，謝謝。/ขอชาดำไม่หวานไม่ใส่น้ำแข็ง/Black tea without sugar or ice, please.
+我去超商買便當。/จะไปร้านสะดวกซื้อซื้อข้าวกล่อง/I'm going to the convenience store for a boxed meal.
+發票可以存載具嗎？/เก็บใบเสร็จในระบบอิเล็กทรอนิกส์ได้ไหม/Can you save the receipt to my e-invoice carrier?
+麻煩幫我加熱。/รบกวนอุ่นให้หน่อย/Could you heat this up for me?
+這臺機器會找零嗎？/เครื่องนี้ทอนเงินไหม/Does this machine give change?
+出二號出口再右轉。/ออกทางออกสองแล้วเลี้ยวขวา/Take exit two and turn right.
+上車前先準備好悠遊卡。/เตรียมบัตรอีซี่การ์ดก่อนขึ้นรถ/Get your EasyCard ready before boarding.
+可以幫我叫計程車嗎？/ช่วยเรียกแท็กซี่ให้ได้ไหม/Could you call me a taxi?
+押金要付幾個月？/มัดจำกี่เดือน/How many months is the deposit?
+我發燒了，附近有診所嗎？/ฉันมีไข้ แถวนี้มีคลินิกไหม/I have a fever. Is there a clinic nearby?
+醫生，這是什麼藥？/คุณหมอ นี่คือยาอะไร/Doctor, what medicine is this?
+我跟同學成了好朋友。/ฉันกับเพื่อนร่วมชั้นกลายเป็นเพื่อนสนิทกัน/My classmate and I became good friends.
+我室友也在這所大學念書。/รูมเมตฉันก็เรียนมหาวิทยาลัยนี้/My roommate also studies at this university.
+中午在餐廳見。/เจอกันที่ร้านตอนเที่ยง/See you at the restaurant at noon.
+我晚上十一點睡覺。/ฉันนอนห้าทุ่ม/I go to bed at eleven at night.
+起床後我會運動。/ตื่นแล้วฉันจะออกกำลัง/I exercise after getting up.
+這部影片介紹了更便宜的方案。/วิดีโอนี้แนะนำทางเลือกที่ถูกกว่า/This video introduces a cheaper option.
+你有什麼建議？/มีคำแนะนำอะไรบ้าง/What would you suggest?
+我的主修是物理。/วิชาเอกของฉันคือฟิสิกส์/My major is physics.
+這學期有哪些專業科目？/เทอมนี้มีวิชาเฉพาะอะไรบ้าง/Which specialized subjects are offered this semester?
+我想去辦公室請教教授。/อยากไปขอคำแนะนำจากอาจารย์ที่ห้องทำงาน/I'd like to consult the professor in the office.
+我們要分組做簡報。/เราต้องแบ่งกลุ่มทำสไลด์/We'll work in groups on the presentation.
+微積分是三學分的必修課。/แคลคูลัสเป็นวิชาบังคับสามหน่วยกิต/Calculus is a required three-credit course.
+這門選修課還有名額嗎？/วิชาเลือกนี้ยังว่างไหม/Are there places left in this elective?
+我要去圖書館還書。/จะไปคืนหนังสือที่ห้องสมุด/I'm going to the library to return books.
+這個座位有網路嗎？/ที่นั่งนี้มีอินเทอร์เน็ตไหม/Is there internet access at this seat?
+七減二等於五。/เจ็ดลบสองเท่ากับห้า/Seven minus two equals five.
+三的平方就是三乘以三。/สามยกกำลังสองคือสามคูณสาม/Three squared is three times three.
+怎麼解這個微分方程？/แก้สมการเชิงอนุพันธ์นี้อย่างไร/How do we solve this differential equation?
+這個極限存在嗎？/ลิมิตนี้มีอยู่ไหม/Does this limit exist?
+直線的斜率是負二。/ความชันเส้นตรงเท่ากับลบสอง/The slope of the line is negative two.
+這個矩陣有兩列三行。/เมทริกซ์นี้มีสองแถวสามคอลัมน์/This matrix has two rows and three columns.
+線性代數課今天教向量。/วันนี้วิชาพีชคณิตเชิงเส้นสอนเวกเตอร์/Today's linear algebra class covers vectors.
+請算出這個矩陣的特徵值。/กรุณาหาค่าเฉพาะของเมทริกซ์นี้/Find the eigenvalues of this matrix.
+哪個是自變數？/ตัวไหนคือตัวแปรอิสระ/Which is the independent variable?
+電荷的單位是庫侖。/หน่วยประจุไฟฟ้าคือคูลอมบ์/Charge is measured in coulombs.
+電感可以把能量儲存在磁場中。/ตัวเหนี่ยวนำเก็บพลังงานในสนามแม่เหล็กได้/An inductor can store energy in a magnetic field.
+這個電阻是十歐姆。/ตัวต้านทานนี้มีค่าสิบโอห์ม/This resistor is ten ohms.
+電容兩端的電壓是多少？/แรงดันคร่อมตัวเก็บประจุเท่าไร/What is the voltage across the capacitor?
+平均電流是兩安培。/กระแสเฉลี่ยสองแอมป์/The average current is two amperes.
+這是半導體元件。/นี่คืออุปกรณ์สารกึ่งตัวนำ/This is a semiconductor device.
+請標出汲極和源極。/โปรดระบุขาเดรนและซอร์ส/Please mark the drain and source.
+嵌入式系統需要整合硬體和軟體。/ระบบฝังตัวต้องรวมฮาร์ดแวร์และซอฟต์แวร์/Embedded systems require hardware and software integration.
+中斷發生時，請讀取暫存器。/เมื่อเกิดอินเทอร์รัปต์ให้อ่านรีจิสเตอร์/Read the register when the interrupt occurs.
+這種序列通訊需要時脈訊號嗎？/การสื่อสารอนุกรมแบบนี้ต้องใช้สัญญาณนาฬิกาไหม/Does this serial interface require a clock signal?
+類比數位轉換器的解析度是多少？/ความละเอียดของ ADC เท่าไร/What is the resolution of the ADC?
+我想比較增益和相位。/อยากเปรียบเทียบอัตราขยายและเฟส/I'd like to compare gain and phase.
+這是降壓轉換器的波形。/นี่คือรูปคลื่นของบั๊กคอนเวอร์เตอร์/This is the buck converter waveform.
+開關導通多久？/สวิตช์นำกระแสนานเท่าไร/How long is the switch on?
+示波器的探棒在哪裡？/โพรบออสซิลโลสโคปอยู่ไหน/Where is the oscilloscope probe?
+可以借我三用電表嗎？/ขอยืมมัลติมิเตอร์ได้ไหม/Can I borrow the multimeter?
+我們用脈波寬度調變來控制開關。/เราใช้ PWM ควบคุมสวิตช์/We use pulse-width modulation to control the switch.
+論文裡有原始數據嗎？/งานวิจัยมีข้อมูลดิบไหม/Does the paper include raw data?
+面試時我介紹了我的專題。/ตอนสัมภาษณ์ฉันแนะนำโครงงานของฉัน/I presented my project during the interview.
+設備故障了，請通知安全人員。/อุปกรณ์ขัดข้อง กรุณาแจ้งเจ้าหน้าที่ความปลอดภัย/The equipment failed. Please notify the safety staff.
+請確認是否已經斷電。/โปรดยืนยันว่าตัดไฟแล้วหรือยัง/Please confirm whether power has been disconnected.
+工作週期是百分之四十。/ดิวตีไซเคิลสี่สิบเปอร์เซ็นต์/The duty cycle is forty percent.
+這是輸入電壓的回授訊號。/นี่คือสัญญาณป้อนกลับของแรงดันขาเข้า/This is the input voltage feedback signal.
+輸出電壓漣波是五十毫伏特。/ริปเปิลแรงดันขาออกห้าสิบมิลลิโวลต์/The output voltage ripple is fifty millivolts.

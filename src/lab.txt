@@ -1,0 +1,5 @@
+用串列埠傳送資料。/ส่งข้อมูลผ่านพอร์ตอนุกรม/Send the data over a serial port.
+請確認晶片選擇訊號。/กรุณาตรวจสัญญาณเลือกชิป/Please check the chip select signal.
+匯流排上的裝置位址是多少？/ที่อยู่อุปกรณ์บนบัสคือเท่าไร/What's the device address on the bus?
+我想模擬電路的暫態響應。/อยากจำลองการตอบสนองชั่วครู่ของวงจร/I want to simulate the circuit's transient response.
+這塊印刷電路板有四層。/แผ่นวงจรพิมพ์นี้มีสี่ชั้น/This printed circuit board has four layers.
