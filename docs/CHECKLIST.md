@@ -1,0 +1,11 @@
+- [x] Independent repository and architecture
+- [x] Dashboard, navigation, preferences
+- [x] Local database, vocabulary, lessons and deterministic scheduling
+- [x] Speech controls, recording and optional transcription
+- [x] Short scripted dialogues and grammar builder
+- [x] 40 lessons across seven phases
+- [x] Offline cache, backups and local metrics
+- [x] Automated checks and responsive layout inspection
+- [x] Documentation, workflow and standalone build
+- [ ] Independent language review and physical-device testing
+- [ ] Authenticate, publish and verify GitHub Pages
