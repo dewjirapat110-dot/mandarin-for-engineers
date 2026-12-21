@@ -1,0 +1,36 @@
+{
+  "name": "mandarin-for-engineers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && node offline.mjs",
+    "test": "vitest run",
+    "lint": "eslint src",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-tc": "^5.3.2",
+    "@fontsource/noto-sans-thai": "^5.3.1",
+    "dexie": "^4.4.7",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "fake-indexeddb": "^6.2.9",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

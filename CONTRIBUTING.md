@@ -1,0 +1,1 @@
+Read docs/CONTENT_GUIDELINES.md before changing content. Preserve IDs and include migration tests for storage changes. Run lint, test, build and e2e before submitting. Exclude personal exports, credentials, raw voice data and identifying screenshots.
